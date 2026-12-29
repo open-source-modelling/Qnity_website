@@ -1,11 +1,11 @@
 # Qnity Consultants
 
-> Qnity Consultants Limited is a specialist actuarial consultancy for life insurers, health insurers and pension funds in the United Kingdom, Europe and Singapore. It works on Solvency II and IFRS modelling, economic scenario generation and validation, yield curves, capital modelling, TCFD and carbon-intensity reporting, and AI tools for actuarial work. Most of what it delivers is working code in Python and Matlab, handed over to the client's own team. Qnity is the main sponsor and maintainer of Open-Source Modelling, an open library of actuarial algorithms. (Not to be confused with Qnity Electronics, the DuPont semiconductor-materials spin-off.)
+> Qnity Consultants Limited is a specialist actuarial consultancy for life insurers, health insurers and pension funds in the United Kingdom, Europe and Dubai. It works on Solvency II and IFRS modelling, economic scenario generation and validation, yield curves, capital modelling, TCFD and carbon-intensity reporting, and AI tools for actuarial work. Most of what it delivers is working code in Python and Matlab, handed over to the client's own team. Qnity is the main sponsor and maintainer of Open-Source Modelling, an open library of actuarial algorithms. (Not to be confused with Qnity Electronics, the DuPont semiconductor-materials spin-off.)
 
 - Company: Qnity Consultants Limited, registered in England and Wales, company number 12061100
 - Registered office: Mansion House, Manchester Road, Altrincham, Cheshire, WA14 4RW, United Kingdom
 - Based in: United Kingdom and Italy; most work is remote, with on-site workshops when needed
-- [Where we work](https://qnityconsultants.com/#where): continental Europe (Solvency II and EIOPA reporting), the United Kingdom (UK insurers, pension providers and the London market), and Singapore (insurers in Singapore and the wider Asian market, under risk-based capital regimes)
+- [Where we work](https://qnityconsultants.com/#where): continental Europe (Solvency II and EIOPA reporting), the United Kingdom (UK insurers, pension providers and the London market), and, from 2027, Dubai (insurers in Dubai and the wider Gulf region, under the UAE's risk-based solvency rules)
 - Working languages: English, Italian, German, Slovenian
 - Founder: [Gregor Fabjan](https://qnityconsultants.com/#who), based in London. BSc and MSc in Financial Mathematics (University of Ljubljana; Erasmus year at TU Munich). Previously at Allianz SE and Deloitte; founder of the insurance ventures Qnity Reciprocal and Know Your Code; has led Open-Source Modelling since 2021. Sits on the Institute and Faculty of Actuaries' Better Sensing and Responding to Change working party. [LinkedIn](https://www.linkedin.com/in/gregorfabjan/), [GitHub](https://github.com/gregorfabjan)
 - Contact: gregor@osmodelling.com
@@ -22,7 +22,7 @@
 
 - [Government-owned pension fund, actuarial transformation (18 months)](https://qnityconsultants.com/#work): moved Solvency reporting from Excel to Python, built a stochastic TVOG model with no need for an external scenario generator, and built a liability forecasting model that produces ORSA reports in one run
 - [UK long-term savings group, sustainability (27 months)](https://qnityconsultants.com/#work): TCFD carbon-intensity reporting for a business with more than £300bn under administration, plus a long-term sustainability forecasting model
-- [UK health insurer, capital modelling (8 months)](https://qnityconsultants.com/#work): four new internal-model modules for long-term equity and credit spread risk, with a Bayesian Metropolis-Hastings approach to calibration risk, built in Matlab
+- [UK life and health insurer, capital modelling (8 months)](https://qnityconsultants.com/#work): four new internal-model modules for long-term equity and credit spread risk, with a Bayesian Metropolis-Hastings approach to calibration risk, built in Matlab
 - [Italian bancassurance group, ESG validation (3 months)](https://qnityconsultants.com/#work): an automated Python framework that validates a vendor's Black-Scholes, Hull-White and Libor market model scenarios every month
 
 ## Open source
