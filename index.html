@@ -306,6 +306,25 @@
     }
   }
 
+  /* ---------- opening actions and results ---------- */
+
+  .actions{display:flex;flex-wrap:wrap;gap:1rem 1.75rem;align-items:center;}
+
+  .button{
+    background:var(--accent);color:var(--paper);
+    font-family:var(--sans);font-size:.9375rem;
+    text-decoration:none;
+    padding:.7rem 1.25rem;border-radius:2px;
+  }
+  .button:hover{background:var(--ink);}
+
+  .places a{
+    color:var(--accent);
+    text-decoration:none;
+    border-bottom:1px solid rgba(47,93,76,.3);
+  }
+  .places a:hover{border-bottom-color:var(--accent);}
+
   /* ---------- full-width section headings ---------- */
 
   .band{padding:3.25rem 0 0;}
@@ -589,6 +608,7 @@
     <section class="hero">
       <h1 class="lede">A small consultancy for the difficult problems in life insurance.</h1>
       <p>We work across life insurance, capital markets, sustainability and AI, for teams that need the answer to hold up under scrutiny. Most of what we deliver is working code.</p>
+      <p class="actions"><a class="button" href="mailto:gregor@osmodelling.com">Email us</a> <a href="#work">See past projects</a></p>
     </section>
 
     <section class="band" id="eiopa-curve">
@@ -601,6 +621,29 @@
       </div>
 
       <p style="margin-top:2rem;max-width:none;"><a href="mailto:gregor@osmodelling.com?subject=New%20EIOPA%20curve" style="color:var(--accent);">Ask about your portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/open-source-modelling/EIOPA_constant_forward_methodology" style="color:var(--accent);">See the code on GitHub</a> &nbsp;·&nbsp; <a href="https://pypi.org/project/eiopa-rfr/" style="color:var(--accent);">Install eiopa-rfr from PyPI</a></p>
+    </section>
+
+    <section class="band" id="results">
+      <h2 class="head">Results</h2>
+
+      <ul class="places">
+        <li>
+          <h3><a href="#pension-fund">ORSA reports in a single run</a></h3>
+          <p>A government-owned pension fund, with a Python model its own team can maintain.</p>
+        </li>
+        <li>
+          <h3><a href="#savings-group">Reports a fiscal quarter sooner</a></h3>
+          <p>A UK long-term savings group, for its flagship fund.</p>
+        </li>
+        <li>
+          <h3><a href="#life-health-insurer">Four new capital model modules</a></h3>
+          <p>A UK life and health insurer, under a new regulatory regime.</p>
+        </li>
+        <li>
+          <h3><a href="#bancassurance-group">Scenario errors caught before use</a></h3>
+          <p>A top-listed Italian bancassurance group, with a check it runs every month.</p>
+        </li>
+      </ul>
     </section>
 
     <section class="band" id="practice">
@@ -686,7 +729,7 @@
     <section class="band" id="work">
       <h2 class="head">Past projects</h2>
 
-      <article class="case">
+      <article class="case" id="pension-fund">
         <div class="lead">
           <h3>A government-owned pension fund</h3>
           <p class="meta"><span>Actuarial transformation</span><span>18 months</span><span>Python, GitHub</span><span>On site and remote</span></p>
@@ -707,7 +750,7 @@
         </div>
       </article>
 
-      <article class="case">
+      <article class="case" id="savings-group">
         <div class="lead">
           <h3>A UK long-term savings group</h3>
           <p class="meta"><span>Sustainability</span><span>27 months</span><span>Excel, Power Query, Sustainalytics</span><span>On site and remote</span></p>
@@ -726,7 +769,7 @@
         </div>
       </article>
 
-      <article class="case">
+      <article class="case" id="life-health-insurer">
         <div class="lead">
           <h3>A UK life and health insurer</h3>
           <p class="meta"><span>Capital modelling</span><span>8 months</span><span>Matlab</span><span>Internal model development</span></p>
@@ -747,7 +790,7 @@
         </div>
       </article>
 
-      <article class="case">
+      <article class="case" id="bancassurance-group">
         <div class="lead">
           <h3>A top-listed Italian bancassurance group</h3>
           <p class="meta"><span>Capital markets</span><span>3 months</span><span>Python</span><span>On site and remote</span></p>
@@ -767,6 +810,8 @@
         <p>The client also allowed part of the methodology to be shared publicly. A reduced version of the validation framework is published on <a href="https://github.com/open-source-modelling/Validation_Economic_Stochastic_Generator">Open-Source Modelling</a>.</p>
         </div>
       </article>
+
+      <p class="more">Working on something similar? <a href="mailto:gregor@osmodelling.com">Email us</a>. A short description of the problem is enough to start.</p>
 
     </section>
 
