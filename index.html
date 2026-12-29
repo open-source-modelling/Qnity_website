@@ -81,7 +81,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Capital markets",
-              "description": "Economic scenario generation, yield curve construction and the long-horizon market assumptions that asset-liability decisions rest on."
+              "description": "Economic scenario generation, yield curve construction, including the new EIOPA curve, and the long-horizon market assumptions that asset-liability decisions rest on."
             }
           },
           {
@@ -591,6 +591,18 @@
       <p>We work across life insurance, capital markets, sustainability and AI, for teams that need the answer to hold up under scrutiny. Most of what we deliver is working code.</p>
     </section>
 
+    <section class="band" id="eiopa-curve">
+      <h2 class="head">The new EIOPA curve</h2>
+
+      <div class="cols">
+        <p class="intro" style="margin-bottom:0;">From 30 January 2027, EIOPA builds the Solvency II risk-free curve with a new method that replaces Smith-Wilson. The effect is largest for liabilities that run beyond 20 years, such as deferred pensions and whole-life cover.</p>
+
+        <p>We have built the new method in Python and published it. The code reproduces EIOPA's own example workbook exactly, including the volatility adjustment and the interest rate shocks. We can compare the old and new curves on your portfolio, update your models and explain the result to your board.</p>
+      </div>
+
+      <p style="margin-top:2rem;max-width:none;"><a href="mailto:gregor@osmodelling.com?subject=New%20EIOPA%20curve" style="color:var(--accent);">Ask about your portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/open-source-modelling/EIOPA_constant_forward_methodology" style="color:var(--accent);">See the code on GitHub</a> &nbsp;·&nbsp; <a href="https://pypi.org/project/eiopa-rfr/" style="color:var(--accent);">Install eiopa-rfr from PyPI</a></p>
+    </section>
+
     <section class="band" id="practice">
       <h2 class="head">What we do</h2>
 
@@ -601,7 +613,7 @@
         </li>
         <li>
           <h3>Capital markets</h3>
-          <p>Economic scenario generation, yield curve construction and the long-horizon market assumptions that asset-liability decisions rest on.</p>
+          <p>Economic scenario generation, yield curve construction, including the new EIOPA curve, and the long-horizon market assumptions that asset-liability decisions rest on.</p>
         </li>
         <li>
           <h3>Sustainability</h3>
@@ -775,7 +787,7 @@
         </li>
         <li>
           <a href="https://github.com/open-source-modelling/EIOPA_constant_forward_methodology">EIOPA_constant_forward_methodology</a>
-          <span>Solvency II risk-free curves built with the new EIOPA constant-forward method.</span>
+          <span>The constant-forward method that EIOPA uses for Solvency II risk-free curves from 30 January 2027.</span>
           <span>Available on PyPI as <a href="https://pypi.org/project/eiopa-rfr/">eiopa-rfr</a>.</span>
         </li>
         <li>
