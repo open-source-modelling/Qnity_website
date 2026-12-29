@@ -12,16 +12,16 @@
 
 ## Services
 
-- [Life insurance](https://qnityconsultants.com/#practice): actuarial modelling, valuation and reporting for life portfolios, including Solvency II balance sheets, IFRS results, ORSA projections and the assumptions behind them
+- [Life insurance](https://qnityconsultants.com/#practice): actuarial modelling, valuation and reporting for life portfolios, including Solvency II balance sheets, capital models, IFRS results, ORSA projections and the assumptions behind them
 - [Capital markets](https://qnityconsultants.com/#practice): economic scenario generation (ESG), independent ESG validation, yield curve construction (Smith-Wilson, Nelson-Siegel-Svensson), interest rate models (Hull-White, Vasicek), and long-horizon market assumptions for asset-liability management
 - [New EIOPA curve](https://qnityconsultants.com/#eiopa-curve): help for insurers moving from Smith-Wilson to the method EIOPA uses for Solvency II risk-free curves from 30 January 2027: comparing the old and new curves on a portfolio, updating models and explaining the result, backed by an open-source Python implementation ([eiopa-rfr](https://pypi.org/project/eiopa-rfr/) on PyPI)
 - [Sustainability](https://qnityconsultants.com/#practice): carbon intensity and TCFD reporting for insurers and pension schemes, plus long-term sustainability forecasting
-- [Innovation](https://qnityconsultants.com/#practice): turning research into open, testable models that an internal team can run and maintain; moving Excel and VBA processes to Python; training actuarial teams in Python and Git
+- [Digital transformation](https://qnityconsultants.com/#practice): moving Excel and VBA processes to Python; building open, testable models that an internal team can run and maintain; training actuarial teams in Python and Git
 - [AI for actuarial work](https://qnityconsultants.com/#practice): AI on repetitive actuarial tasks where the result can be verified, such as OCR extraction of SFCR tables, validation of input data files, plain-English testing of Excel workbooks, and Claude skills that answer from bundled verified data; also measuring how AI assistants (Claude, GPT, Gemini) rank and describe life insurers to customers
 
 ## Past projects
 
-- [Government-owned pension fund, actuarial transformation (18 months)](https://qnityconsultants.com/#work): moved Solvency reporting from Excel to Python, built a stochastic TVOG model with no need for an external scenario generator, and built a liability forecasting model that produces ORSA reports in one run
+- [Government-owned pension fund, digital transformation (18 months)](https://qnityconsultants.com/#work): moved Solvency reporting from Excel to Python, built a stochastic TVOG model with no need for an external scenario generator, and built a liability forecasting model that produces ORSA reports in one run
 - [UK long-term savings group, sustainability (27 months)](https://qnityconsultants.com/#work): TCFD carbon-intensity reporting for a business with more than £300bn under administration, plus a long-term sustainability forecasting model
 - [UK life and health insurer, capital modelling (8 months)](https://qnityconsultants.com/#work): four new internal-model modules for long-term equity and credit spread risk, with a Bayesian Metropolis-Hastings approach to calibration risk, built in Matlab
 - [Italian bancassurance group, ESG validation (3 months)](https://qnityconsultants.com/#work): an automated Python framework that validates a vendor's Black-Scholes, Hull-White and Libor market model scenarios every month
